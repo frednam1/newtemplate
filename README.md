@@ -1,2 +1,3 @@
 # newtemplate
-Testing Github
+Testing [Github](https://github.com/)
+
